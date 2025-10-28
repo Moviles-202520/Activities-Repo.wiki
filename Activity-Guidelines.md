@@ -93,4 +93,27 @@ A working thread is needed to process images. Heavy images on the main thread ca
 
 ### 6. Additional Critical Operations
 
+## 4. Action to use 
+
+### 1. HTTP Requests.
+Multi-thread, Async function 
+
+### 2. Local I/O Access.
+
+### 3. Long Tasks Running Locally.
+Multi-thread, Async function
+
+### 4. Painting Data to Scrollable Lists
+Memory-Managment
+
+
+
+### 5. Bitmaps Usage
+Multi-thread, Memory-Managment
+
+
+
+
+### 6. Additional Critical Operations
+
 
