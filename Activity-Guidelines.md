@@ -1,6 +1,6 @@
 # Kotlin:
 
-### 1. List of Performance Points of Failure (PPoF):
+## 1. List of Performance Points of Failure (PPoF):
 
 ### 1. HTTP Requests
 
@@ -47,3 +47,21 @@ Data synchronization when app returns from background
 Activity/Fragment lifecycle management (onCreate, onResume, onPause)
 Push notifications about trending news or ratings
 Real-time search operations as user types
+
+## 2. Locations in the code involved with Performance Points of Failure (PPoF):
+
+### 1. HTTP Requests.
+
+<img width="1813" height="1002" alt="image" src="https://github.com/user-attachments/assets/befc2c0e-924b-4691-8125-e84e5f745fb6" />
+
+### 2. Local I/O Access.
+
+### 3. Long Tasks Running Locally.
+
+### 4. Painting Data to Scrollable Lists
+
+### 5. Bitmaps Usage
+
+### 6. Additional Critical Operations
+
+
