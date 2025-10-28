@@ -59,8 +59,13 @@ Real-time search operations as user types
 ### 3. Long Tasks Running Locally.
 
 ### 4. Painting Data to Scrollable Lists
+<img width="1866" height="1094" alt="image" src="https://github.com/user-attachments/assets/191c2b89-e8ab-4b64-b399-a963477fc5a5" />
+
 
 ### 5. Bitmaps Usage
+
+<img width="1863" height="1090" alt="image" src="https://github.com/user-attachments/assets/e13882ba-e8ef-48d0-ba4c-9a7f90e3d15b" />
+
 
 ### 6. Additional Critical Operations
 
