@@ -69,4 +69,28 @@ Real-time search operations as user types
 
 ### 6. Additional Critical Operations
 
+## Worker thread, Async function or nothing at all.
+
+
+### 1. HTTP Requests.
+For the HTTP Requests the app needs a Worker thread. Which inside has an async function that handles the call of the API. This way we do not block the application. 
+
+### 2. Local I/O Access.
+
+### 3. Long Tasks Running Locally.
+A worker thread is the way to go in this case. As there is a need for the task to execute in the background without suspending the entire application. Activities such as calculating the new average after a new rating has been submitted can take a few moments. And the app cannot be delayed. 
+
+### 4. Painting Data to Scrollable Lists
+This problem is not solved with a thread or a task executing in the background. An optimization is needed but not in this way. Memory needs to be optimized and for this a recycle approach is going to be implemented. 
+
+
+
+### 5. Bitmaps Usage
+A working thread is needed to process images. Heavy images on the main thread can cause a crash of freeze in the application. That is why in case the image has not been processed yet a thread allows the application to function without the image. This is what we want to achieve. 
+
+
+
+
+### 6. Additional Critical Operations
+
 
